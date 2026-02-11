@@ -1,0 +1,33 @@
+// This is your Prisma schema file
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// User model for authentication
+model User {
+  id        String    @id @default(uuid())
+  email     String    @unique
+  name      String?
+  password  String
+  memories  Memory[]
+  createdAt DateTime  @default(now())
+}
+
+// Memory model for AI interactions
+model Memory {
+  id        String   @id @default(uuid())
+  userId    String
+  content   String
+  type      String
+  embedding String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}

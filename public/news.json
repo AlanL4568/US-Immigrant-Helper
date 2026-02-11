@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "Welcome to NC Newcomer Helper!",
+    "date": "2024-10-27",
+    "content": "We are excited to launch this platform to help new immigrants settle in North Carolina.",
+    "image": "https://placehold.co/600x400/e0e0e0/333333?text=Welcome"
+  },
+  {
+    "id": "2",
+    "title": "DMV New Rules Update",
+    "date": "2024-11-05",
+    "content": "The NC DMV has updated its requirements for Real ID. Make sure to bring two proofs of address.",
+    "image": "https://placehold.co/600x400/e0e0e0/333333?text=DMV"
+  },
+  {
+    "id": "3",
+    "title": "Community Event: Weekend Picnic",
+    "date": "2024-11-12",
+    "content": "Join us for a community picnic at Lake Jordan this Saturday. Everyone is welcome!",
+    "image": "https://placehold.co/600x400/e0e0e0/333333?text=Picnic"
+  }
+]
